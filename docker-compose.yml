@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   car-tracker:
-    image: 192.168.0.2:5000/car-tracker:latest
+    image: 192.168.0.12:5000/car-tracker:latest
     container_name: car-tracker
     restart: unless-stopped
     env_file:
