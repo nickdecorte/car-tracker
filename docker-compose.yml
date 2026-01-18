@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  car-tracker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: car-tracker
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Persist data directory for counters and logs
+      - ./data:/app/data
+      # Mount YOLO model file
+      - ./yolov5nu.pt:/app/yolov5nu.pt:ro
