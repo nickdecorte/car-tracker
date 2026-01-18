@@ -1,0 +1,7 @@
+yolov8n.pt
+yolov5nu.pt
+runs
+data
+.env
+
+src/__pycache__
